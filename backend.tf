@@ -1,6 +1,6 @@
 terraform {
   backend "gcs" {
-    bucket = "neha-tfstate-vm-bucket-cicd"
+    bucket = "neha-tfstate-vpc-bucket-cicd"
     prefix = "terraform/vpc"
   }
 }
